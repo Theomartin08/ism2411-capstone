@@ -1,5 +1,8 @@
 # ISM2411 Capstone - Shipping & Delivery Analysis
 
+Capstone video: https://youtu.be/cSdHFr2GHag?si=SpH5MK_OtsQpLVMh
+
+
 ## How to run it
 1. Install the packages: pip install pandas matplotlib
 2. Keep the data and charts folders next to the script
